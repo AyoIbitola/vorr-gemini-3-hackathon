@@ -1,0 +1,27 @@
+{
+    "00:00": {
+        "x": 582,
+        "y": 325,
+        "note": "Safe: Focused on Hot Stick / Fuse"
+    },
+    "00:05": {
+        "x": 200,
+        "y": 200,
+        "note": "Warning: Distraction (Trees/Horizon)"
+    },
+    "00:09": {
+        "x": 900,
+        "y": 500,
+        "note": "Critical: Hazard Look (Ground Crew / Traffic)"
+    },
+    "00:14": {
+        "x": 582,
+        "y": 325,
+        "note": "Resolved: Correction Verified (Back to Work)"
+    },
+    "00:20": {
+        "x": 582,
+        "y": 325,
+        "note": "Safe: Continuing work"
+    }
+}
